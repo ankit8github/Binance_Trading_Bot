@@ -1,0 +1,1 @@
+#this file is used to make the bot folder a package, allowing us to import modules from it. It can be left empty or used to initialize the package.
